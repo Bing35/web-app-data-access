@@ -1,0 +1,27 @@
+{% extends "layout.html" %}
+
+{% block title %}data{% endblock %}
+
+{% block content %}
+    <h2>Table in450a</h2>
+    <table border="1">
+        {% for row in a %}
+        <tr>
+            {% for cell in row %}
+            <td>{{ cell }}</td>
+            {% endfor %}
+        </tr>
+        {% endfor %}
+    </table>
+
+    <h2>Table in450b</h2>
+    <table border="1">
+        {% for row in b %}
+        <tr>
+            {% for cell in row %}
+            <td>{{ cell }}</td>
+            {% endfor %}
+        </tr>
+        {% endfor %}
+    </table>
+{% endblock %}

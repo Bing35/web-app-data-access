@@ -1,0 +1,22 @@
+{% extends "layout.html" %}
+
+{% block title %}Stats - {{ table }}{% endblock %}
+
+{% block content %}
+<h1>Statistics for {{ table }}</h1>
+
+<p>Total rows: {{ count }}</p>
+
+<h2>Data</h2>
+<table border="1">
+    <tbody>
+        {% for row in rows %}
+        <tr>
+            {% for cell in row %}
+            <td>{{ cell }}</td>
+            {% endfor %}
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+{% endblock %}

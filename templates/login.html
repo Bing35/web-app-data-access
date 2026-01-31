@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Database Login</title>
+</head>
+<body>
+    <h1>Database Login</h1>
+    
+    {% if error %}
+    <p style="color: red;">Error: {{ error }}</p>
+    {% endif %}
+    
+    <form method="POST">
+        <label>Server IP:</label><br>
+        <input type="text" name="server_ip" value="db-postgresql-nyc3-87515-do-user-12154947-0.l.db.ondigitalocean.com" required><br><br>
+        
+        <label>Server Port:</label><br>
+        <input type="text" name="server_port" value="25060" required><br><br>
+        
+        <label>Database Name:</label><br>
+        <input type="text" name="database_name" value="assign2_2" required><br><br>
+        
+        <label>Username:</label><br>
+        <input type="text" name="username" value="in450a" required><br><br>
+        
+        <label>Password:</label><br>
+        <input type="password" name="password" value="a" required><br><br>
+        
+        <button type="submit">Connect</button>
+    </form>
+
+    <div>
+        <h2>username and passwords:</h2>
+        <ul><li>in450a</li><li>a</li></ul>
+        <ul><li>in450b</li><li>b</li></ul>
+        <ul><li>in450c</li><li>c</li></ul>
+    </div>
+</body>
+</html>

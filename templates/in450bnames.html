@@ -1,0 +1,19 @@
+{% extends "layout.html" %}
+
+{% block title %}IN450B Names{% endblock %}
+
+{% block content %}
+<h1>IN450B Names</h1>
+<table border="1">
+    <tr>
+        <th>First Name</th>
+        <th>Last Name</th>
+    </tr>
+    {% for name in names %}
+    <tr>
+        <td>{{ name[0] }}</td>
+        <td>{{ name[1] }}</td>
+    </tr>
+    {% endfor %}
+</table>
+{% endblock %}
